@@ -211,7 +211,7 @@ async function buscarCompletadoPrevio(
     if (
       sid !== sessionActual &&
       wa === whatsapp &&
-      ['resultado', 'resultado_completo', 'whatsapp_contactado'].includes(estado)
+      ['resultado', 'resultado_completo', 'whatsapp_contactado', 'cta_whatsapp_click'].includes(estado)
     ) {
       return true
     }
