@@ -7,7 +7,6 @@ import { getSheetsClient } from '@/lib/sheets'
 import { hasSheetsConfig } from '@/lib/db/sheets-store'
 import {
   completeDiagnostico,
-  movePipelineLead,
   recordProgress,
 } from '@/lib/db/repository'
 import { calcularScores, type Scores } from '@/lib/scoring'
@@ -283,10 +282,8 @@ export async function POST(req: NextRequest) {
         utmSource: utm_source,
       })
     } else if (ev === 'cta_click') {
-      await movePipelineLead({
-        leadId: sid,
-        nuevaEtapa: 'EN_CONTACTO_WHATSAPP',
-      })
+      // Solo registra el clic del CTA. No prueba que WhatsApp se haya abierto
+      // ni que el usuario haya enviado el mensaje; el avance comercial es manual.
     } else {
       await recordProgress({
         sessionId: sid,
@@ -369,7 +366,7 @@ export async function POST(req: NextRequest) {
         break
       case 'cta_click':
         updates.R = 'SÍ'
-        updates.F = 'whatsapp_contactado'
+        updates.F = 'cta_whatsapp_click'
         break
       case 'abandono':
         updates.P = paso || 'desconocido'
