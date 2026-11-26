@@ -778,8 +778,8 @@ export async function getAdminDashboardData(): Promise<{
           pipelineMap.set(s.session_id, {
             lead_id: `lead_${s.session_id.slice(0, 12)}`,
             sesion_id: s.session_id,
-            etapa_kanban:
-              s.cta_click === 'SÍ' ? 'EN_CONTACTO_WHATSAPP' : 'COMPLETADO_SIN_CONTACTO',
+            // Un clic en el CTA no demuestra que haya habido contacto.
+            etapa_kanban: 'COMPLETADO_SIN_CONTACTO',
             sla_limite_atencion: new Date(
               (Date.parse(s.ultimo_update || s.fecha_inicio) || Date.now()) + 48 * 3600 * 1000
             ).toISOString(),
