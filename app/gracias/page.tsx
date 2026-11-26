@@ -26,7 +26,7 @@ export default function GraciasPage() {
       </h1>
 
       <p className="text-mc-gris text-xl lg:text-xl max-w-sm lg:max-w-md leading-relaxed mb-10 lg:mb-12">
-        Sindy te contacta en las próximas horas.
+        Si se abrió WhatsApp, revisá el mensaje y tocá Enviar para contactar a Sindy. Si no se abrió, usá el enlace de WhatsApp de abajo.
       </p>
 
       <div className="flex flex-col gap-4 lg:gap-5 w-full max-w-xs lg:max-w-sm">
