@@ -18,7 +18,7 @@ const WHATSAPP_FULL = COD_PAIS + WA
 const RESPUESTAS = [3, 3, 3, 3, 1, 3, 1, 3]
 const TIEMPOS = [3, 3, 3, 3, 3, 3, 3, 3]
 const PERFIL_ESPERADO = 'SATURADO'
-const PASOS_COMPLETADO = ['resultado', 'resultado_completo', 'whatsapp_contactado']
+const PASOS_COMPLETADO = ['resultado', 'resultado_completo', 'whatsapp_contactado', 'cta_whatsapp_click']
 const EVENTOS_ESPERADOS = [
   'landing', 'nombre_ingresado',
   'pregunta_respondida', 'pregunta_respondida', 'pregunta_respondida', 'pregunta_respondida',
