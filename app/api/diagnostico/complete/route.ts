@@ -69,7 +69,7 @@ async function syncFunnelSheetRow(params: {
     if (
       sid !== params.sessionId &&
       wa === params.whatsappFull &&
-      ['resultado', 'resultado_completo', 'whatsapp_contactado'].includes(estado)
+      ['resultado', 'resultado_completo', 'whatsapp_contactado', 'cta_whatsapp_click'].includes(estado)
     ) {
       duplicado = true
     }
